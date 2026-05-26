@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "MultiMango Typer",
+  "version": "1.0",
+  "description": "Paste text and have it typed character-by-character into an input field.",
+  "permissions": ["activeTab", "scripting", "storage", "debugger"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MultiMango Typer"
+  }
+}
